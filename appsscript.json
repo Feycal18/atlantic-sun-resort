@@ -1,0 +1,5 @@
+{
+  "timeZone": "Atlantic/Canary",
+  "runtimeVersion": "V8",
+  "exceptionLogging": "STACKDRIVER"
+}
